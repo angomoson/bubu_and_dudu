@@ -1,0 +1,3 @@
+# Original photo uploads stay local; the site uses metadata-stripped copies.
+/photo/
+.DS_Store
